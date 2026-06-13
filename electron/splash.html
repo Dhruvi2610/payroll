@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 420px; height: 260px;
+      background: transparent;
+      overflow: hidden;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    .card {
+      width: 100%; height: 100%;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    .icon {
+      width: 64px; height: 64px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px;
+    }
+    h1 {
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      text-align: center;
+      line-height: 1.3;
+    }
+    p {
+      color: rgba(255,255,255,0.7);
+      font-size: 12px;
+      text-align: center;
+    }
+    .loader {
+      width: 180px; height: 4px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .loader-bar {
+      height: 100%;
+      background: #fff;
+      border-radius: 4px;
+      animation: load 2.5s ease-in-out infinite;
+    }
+    @keyframes load {
+      0%   { width: 0%;   margin-left: 0; }
+      50%  { width: 60%;  margin-left: 20%; }
+      100% { width: 0%;   margin-left: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">🎓</div>
+    <h1>College Payroll<br/>Management System</h1>
+    <p>Starting backend services…</p>
+    <div class="loader"><div class="loader-bar"></div></div>
+  </div>
+</body>
+</html>
